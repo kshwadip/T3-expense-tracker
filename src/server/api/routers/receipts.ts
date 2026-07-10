@@ -78,7 +78,7 @@ export const receiptsRouter = createTRPCRouter({
       // ── Groq Vision extraction ──────────────────────────────────────────
       try {
         const response = await groq.chat.completions.create({
-          model: "meta-llama/llama-4-scout-17b-16e-instruct",
+          model: "qwen/qwen3.6-27b",
           response_format: { type: "json_object" },
           messages: [{
             role: "user",
