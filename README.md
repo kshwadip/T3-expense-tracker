@@ -1,6 +1,6 @@
 # ExpenseAI — AI-Powered Receipt Tracker for India
 
-A full-stack expense tracking application built for the Indian tax context. Photograph a receipt and Llama 4 Scout (via Groq) extracts all the data automatically — merchant, line items, GST rate, ITC eligibility, and anomaly flags. Built for freelancers and small businesses that need clean records for their CA.
+A full-stack expense tracking application built for the Indian tax context. Photograph a receipt and qwen3.6-27b (via Groq) extracts all the data automatically — merchant, line items, GST rate, ITC eligibility, and anomaly flags. Built for freelancers and small businesses that need clean records for their CA.
 
 **Live:** `https://t3-expense-tracker-zeta.vercel.app`
 
@@ -39,7 +39,7 @@ User (mobile browser)
    ├── tRPC API
    └── upload mutation
          ├── Supabase Storage  ← image stored here
-         ├── Groq Vision API   ← Llama 4 Scout extracts data
+         ├── Groq Vision API   ← qwen3.6-27b extracts data
          └── Supabase PostgreSQL ← receipt + line items persisted
 ```
 
@@ -58,7 +58,7 @@ Everything runs on Vercel. Groq extraction is synchronous — the mutation compl
 | Database | Supabase PostgreSQL |
 | File Storage | Supabase Storage |
 | Auth | NextAuth v5 — Discord OAuth |
-| AI | Groq API — Llama 4 Scout 17B |
+| AI | Groq API — qwen3.6-27b |
 | Deployment | Vercel |
 | Styling | Tailwind CSS |
 | Validation | Zod |
